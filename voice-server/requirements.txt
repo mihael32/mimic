@@ -1,0 +1,5 @@
+coqui-tts[codec,ja,ko,zh]
+faster-whisper
+torch
+torchaudio
+numpy
